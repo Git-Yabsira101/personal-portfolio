@@ -3,6 +3,8 @@
 
 A responsive personal portfolio website showcasing my academic journey, technical skills, projects, professional development, leadership experiences, and community involvement.
 
+Live Link: https://git-yabsira101.github.io/personal-portfolio/
+
 ## About Me
 
 I am a Computer Science student at Texas Christian University (TCU), with a particular interest in cybersecurity, artificial intelligence, software engineering, and entrepreneurship.
